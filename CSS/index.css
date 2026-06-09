@@ -133,15 +133,15 @@ font-size: 12px;
 }
 
 /* priority styling */
-.high {
+.Studying {
 border-left: 3px solid #ef4444;
 }
 
-.medium {
+.Teaching {
 border-left: 3px solid #f59e0b;
 }
 
-.low {
+.Revising {
 border-left: 3px solid #22c55e;
 }
 
