@@ -244,7 +244,7 @@ transform: scale(0.97);
     background-position: right 12px center;
     background-size: 16px;
 
-    transition: 0.3s ease;
+    transition: 0.2s ease;
 }
 
 #filter:hover {
